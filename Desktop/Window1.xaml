@@ -31,8 +31,20 @@
         <TextBox Grid.Column="1" HorizontalAlignment="Left" Margin="377,199,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="333" Height="30" AutomationProperties.Name="Введите пароль" FontSize="18" Text="exam@yandex.ru" Foreground="Gray" TextChanged="TextBox_TextChanged"/>
         <TextBox Grid.Column="1" HorizontalAlignment="Left" Margin="377,120,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="333" Height="30" AutomationProperties.Name="Введите пароль" FontSize="18" Text="Введите имя пользователя" Foreground="Gray" TextChanged="TextBox_TextChanged_1"/>
         <TextBox Grid.Column="1" HorizontalAlignment="Left" Margin="377,387,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="333" Height="30" AutomationProperties.Name="Введите пароль" FontSize="18" Text="Повторите пароль" Foreground="Gray"/>
-        <Button Content="Зарегистироваться" HorizontalAlignment="Left" Margin="381,435,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.527,0.433" Height="44" Width="334" FontSize="20" Foreground="White" Background="#FFDE4949" Grid.Column="1" Click="Button_Click"/>
-        <Button Content="Назад" HorizontalAlignment="Left" Margin="381,489,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.527,0.433" Height="44" Width="334" FontSize="20" Foreground="White" Background="#FFDE4949" Grid.Column="1"/>
+        <Button Content="Зарегистироваться" HorizontalAlignment="Left" Margin="381,435,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.527,0.433" Height="44" Width="334" FontSize="20" Foreground="White" Background="#FFDE4949" Grid.Column="1" Click="Button_Click">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="10 10 0 0"/>
+                </Style>
+            </Button.Resources>
+        </Button>
+        <Button Content="Назад" HorizontalAlignment="Left" Margin="381,489,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.527,0.433" Height="44" Width="334" FontSize="20" Foreground="White" Background="#FFDE4949" Grid.Column="1">
+            <Button.Resources>
+                <Style TargetType="Border">
+                    <Setter Property="CornerRadius" Value="0 0 10 10"/>
+                </Style>
+            </Button.Resources>
+        </Button>
 
     </Grid>
 </Window>
