@@ -5,8 +5,11 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Desktop"
         mc:Ignorable="d"
-        Title="Window3" Height="450" Width="800">
-    <Grid>
-        
+        Title="Категории" Height="66" Width="800">
+    <Grid Height="51" VerticalAlignment="Top">
+        <Label Content="Дом" HorizontalAlignment="Left" Margin="44,0,0,0" VerticalAlignment="Center" Foreground="#FF75C552" FontSize="20"/>
+        <Label Content="Работа" HorizontalAlignment="Left" Margin="127,0,0,0" VerticalAlignment="Center" FontSize="20" Foreground="#FFF39A16"/>
+        <Label Content="Учеба" HorizontalAlignment="Left" Margin="242,0,0,0" VerticalAlignment="Center" FontSize="20" Foreground="#FF4E00FF"/>
+        <Label Content="Отдых" HorizontalAlignment="Left" Margin="344,0,0,0" VerticalAlignment="Center" FontSize="20" Foreground="#FFEA20EC"/>
     </Grid>
 </Window>
